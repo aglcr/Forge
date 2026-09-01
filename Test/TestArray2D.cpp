@@ -2,8 +2,8 @@
 #include <stdexcept>
 #include <cstdlib>
 
-#include "../Src/Array2D.h"
-#include "../Src/CircularBufferAllocator.h"
+#include "../Source/Array2D.h"
+#include "../Source/CircularBufferAllocator.h"
 
 using namespace std;
 

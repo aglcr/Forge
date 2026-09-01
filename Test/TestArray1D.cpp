@@ -2,9 +2,9 @@
 #include <stdexcept>
 #include <cstdlib>
 
-#include "../Src/Array1D.h"
-#include "../Src/CircularBufferAllocator.h"
-#include "../Src/StaticArray1D.h"
+#include "../Source/Array1D.h"
+#include "../Source/CircularBufferAllocator.h"
+#include "../Source/StaticArray1D.h"
 
 using namespace std;
 

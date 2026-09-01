@@ -12,11 +12,14 @@ endif()
 project ("Forge")
 
 # Add source to this project's executable.
-add_executable (ForgeTestArray1D "Tests/TestArray1D.cpp" )
-add_executable (ForgeTestArray2D  "Tests/TestArray2D.cpp" )
-add_executable (ForgeTestStaticArray2D "Tests/TestStaticArray2D.cpp" )
-add_executable (ForgeTestStaticArray1D "Tests/TestStaticArray1D.cpp" )
-add_executable (ForgeTestRingAllocator "Tests/TestRingAllocator.cpp" )
+add_executable (ForgeTestArray1D "Test/TestArray1D.cpp" )
+add_executable (ForgeTestArray2D  "Test/TestArray2D.cpp" )
+add_executable (ForgeTestStaticArray2D "Test/TestStaticArray2D.cpp" )
+add_executable (ForgeTestStaticArray1D "Test/TestStaticArray1D.cpp" )
+add_executable (ForgeTestRingAllocator "Test/TestRingAllocator.cpp" )
+add_executable (ForgeTestFlatMap "Test/TestFlatMap.cpp" )
+
+# FlatMap test
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ForgeTestArray1D PROPERTY CXX_STANDARD 20)
@@ -24,6 +27,7 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ForgeTestStaticArray2D PROPERTY CXX_STANDARD 20)
   set_property(TARGET ForgeTestStaticArray1D PROPERTY CXX_STANDARD 20)
   set_property(TARGET ForgeTestRingAllocator PROPERTY CXX_STANDARD 20)
+  set_property(TARGET ForgeTestFlatMap PROPERTY CXX_STANDARD 20)
 endif()
 
 # TODO: Add tests and install targets if needed.

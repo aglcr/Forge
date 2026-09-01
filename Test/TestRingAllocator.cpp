@@ -2,8 +2,8 @@
 #include <stdexcept>
 #include <cstdlib>
 
-#include "../Src/RingAllocator.h"
-#include "../Src/Array1D.h"
+#include "../Source/RingAllocator.h"
+#include "../Source/Array1D.h"
 
 using namespace std;
 

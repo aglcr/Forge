@@ -2,7 +2,7 @@
 #include <stdexcept>
 #include <cstdlib>
 
-#include "../Src/StaticArray2D.h"
+#include "../Source/StaticArray2D.h"
 
 using namespace std;
 
