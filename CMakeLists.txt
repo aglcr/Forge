@@ -18,8 +18,7 @@ add_executable (ForgeTestStaticArray2D "Test/TestStaticArray2D.cpp" )
 add_executable (ForgeTestStaticArray1D "Test/TestStaticArray1D.cpp" )
 add_executable (ForgeTestRingAllocator "Test/TestRingAllocator.cpp" )
 add_executable (ForgeTestFlatMap "Test/TestFlatMap.cpp" )
-
-# FlatMap test
+add_executable (ForgeTestThreadPool "Test/TestThreadPool.cpp" )
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ForgeTestArray1D PROPERTY CXX_STANDARD 20)
@@ -28,6 +27,7 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ForgeTestStaticArray1D PROPERTY CXX_STANDARD 20)
   set_property(TARGET ForgeTestRingAllocator PROPERTY CXX_STANDARD 20)
   set_property(TARGET ForgeTestFlatMap PROPERTY CXX_STANDARD 20)
+  set_property(TARGET ForgeTestThreadPool PROPERTY CXX_STANDARD 20)
 endif()
 
 # TODO: Add tests and install targets if needed.
